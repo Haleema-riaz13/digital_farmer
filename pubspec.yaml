@@ -1,0 +1,39 @@
+name: digital_farmer
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  avatar_glow: ^3.0.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # ✅ Icon package yahan hona chahiye
+  flutter_launcher_icons: ^0.13.1
+
+# ✅ Icon configuration (File ke bilkul end mein)
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/app_icon.png" # Aapka icon path
+  adaptive_icon_background: "#0A0E0A"
+  adaptive_icon_foreground: "assets/app_icon.png"
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/farm_background.png
+    - assets/farmer_avatar.png
+    - assets/img.png
+    - assets/img1.png
+    - assets/app_icon.png
